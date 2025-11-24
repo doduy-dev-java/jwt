@@ -1,2 +1,7 @@
-/mvnw text eol=lf
-*.cmd text eol=crlf
+# Thiết lập các file văn bản (text files) sử dụng chính sách ngắt dòng "auto"
+* text=auto
+
+# Cưỡng chế các file script hoặc cấu hình quan trọng sử dụng LF (Unix style)
+*.sh text eol=lf
+*.properties text eol=lf
+*.xml text eol=lf
